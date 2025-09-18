@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+body{
+    --tw-bg-opacity: 1;
+    background-color: rgba(17, 9, 69, 0.819);
+}
+
+@theme{
+    --color-background: var(--background);
+    --color-border: var(--border);
+    --color-muted: var(--muted);
+}
+
+:root {
+    --color-background: #fff;
+    --color-border: #000;
+    --color-muted: #1240d5;
+}
+
+.dark{
+    --color-background: #000;
+    --color-border: #fff;
+    --color-muted: #7b7b7b;
+}
